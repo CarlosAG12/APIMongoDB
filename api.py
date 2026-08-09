@@ -4,7 +4,7 @@ from pymongo import MongoClient
 
 app = FastAPI()
 
-cliente = MongoClient("mongodb+srv://admin:xWA1o5ruCfAGEiUz@transcripcion.pwfccmu.mongodb.net/?appName=Transcripcion")
+cliente = MongoClient("mongodb+srv://admin:F377TeaALv2TMqqY@transcripcion.pwfccmu.mongodb.net/?appName=Transcripcion")
 
 db = cliente["NOVA"]
 
